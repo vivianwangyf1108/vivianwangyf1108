@@ -1,16 +1,82 @@
-## Hi there 👋
+# Hi, I'm Yen-Fen Wang
 
-<!--
-**vivianwangyf1108/vivianwangyf1108** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Research | Machine Learning | Data Science**
 
-Here are some ideas to get you started:
+Management Science graduate from National Yang Ming Chiao Tung University (NYCU), with interdisciplinary training in Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests lie at the intersection of data science, deep learning, and intelligent decision-making. I am particularly interested in data-efficient learning and how data selection strategies influence model performance.
+
+---
+
+## Education
+
+**National Yang Ming Chiao Tung University (NYCU)**
+- B.B.A. in Management Science
+- Interdisciplinary Program in Artificial Intelligence
+- GPA: 4.0 / 4.3
+
+## Research Interests
+
+- Data-centric AI
+- Dataset Pruning and Dataset Distillation
+- Coreset Selection
+- Machine Learning and Deep Learning
+- Recommender Systems
+- Intelligent Optimization
+
+## Research Experience
+
+### Extreme Dataset Pruning
+
+Individual research under faculty supervision at NYCU.
+
+- Investigating the trade-off between sample easiness and feature-space representativeness.
+- Exploring two-stage data selection using EL2N, K-Means, and K-Center.
+- Conducting preliminary experiments on ImageNet-1K under extreme data budgets.
+- Analyzing the relationship between selection order, data budgets, and model performance.
+
+## Selected Academic Projects
+
+| Project | Methods |
+|---|---|
+| Extreme Dataset Pruning | EL2N, Coreset Selection, ResNet |
+| Flexible Job-Shop Scheduling | GNN, DRL, Gumbel Search |
+| Breast Tumor Image Classification | CNN, KNN, Transfer Learning |
+| Traffic Volume Forecasting | LSTM, Random Forest, Regression |
+| Adolescent Mental Health Analysis | Machine Learning, Statistical Analysis |
+
+## Technical Skills
+
+### Programming & Data Analysis
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+### Machine Learning & Deep Learning
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+CNN | GNN | DRL | LSTM | Coreset Selection
+
+### Visualization & Development
+
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+## Industry Experience
+
+**Shopee — Data Analytics & Marketing Intern**
+
+- Business data analysis
+- Dashboard development
+- Data visualization and reporting
+- Cross-functional project collaboration
+
+---
+
+Interested in building data-efficient and intelligent AI systems through research and practical applications.
