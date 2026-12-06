@@ -37,13 +37,13 @@ Individual research under faculty supervision at NYCU.
 
 ## Selected Academic Projects
 
-| Project | Methods |
-|---|---|
-| Extreme Dataset Pruning | EL2N, Coreset Selection, ResNet |
-| Flexible Job-Shop Scheduling | GNN, DRL, Gumbel Search |
-| Breast Tumor Image Classification | CNN, KNN, Transfer Learning |
-| Traffic Volume Forecasting | LSTM, Random Forest, Regression |
-| Adolescent Mental Health Analysis | Machine Learning, Statistical Analysis |
+| Project | Methods | Project Type |
+|---|---|---|
+| [Extreme Dataset Pruning](https://github.com/vivianwangyf1108/extreme-dataset-pruning) | EL2N, K-Means, K-Center, ResNet18 | Research & Implementation |
+| [Flexible Job-Shop Scheduling](https://github.com/vivianwangyf1108/fjsp-gnn-drl) | GNN, DRL, Gumbel Search | Research Showcase |
+| [Breast Tumor Image Classification](https://github.com/vivianwangyf1108/breast-tumor-classification) | CNN, KNN, Transfer Learning | Project Showcase |
+| [Traffic Volume Forecasting](https://github.com/vivianwangyf1108/traffic-volume-forecasting) | LSTM, Random Forest, Feature Selection | Project Showcase |
+| [Adolescent Mental Health Analysis](https://github.com/vivianwangyf1108/adolescent-mental-health-analysis) | Machine Learning, Statistical Inference | Project Showcase |
 
 ## Technical Skills
 
